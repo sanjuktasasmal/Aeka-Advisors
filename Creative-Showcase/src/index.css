@@ -1,0 +1,287 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background-attachment: fixed;
+  color: #333;
+}
+
+/* =====================
+   AUTH (LOGIN / SIGNUP)
+===================== */
+.auth {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  transition: 0.3s ease;
+}
+
+.auth:hover {
+  transform: translateY(-5px);
+}
+
+.auth h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #111;
+}
+
+.auth input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.auth input:focus {
+  border-color: #0077ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 119, 255, 0.35);
+}
+
+/* =====================
+   SIGNUP BUTTON
+===================== */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 114, 255, 0.4);
+}
+
+/* =====================
+   LOGIN BUTTON
+===================== */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #dd2476, #ff512f);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(221, 36, 118, 0.4);
+}
+
+/* =====================
+   DASHBOARD ACTION BUTTONS
+===================== */
+button.clear {
+  background: linear-gradient(135deg, #ff4b5c, #ff1e56);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 7px;
+}
+
+button.clear:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 75, 92, 0.4);
+}
+
+/* =====================
+   LOGOUT BUTTON (UPDATED)
+===================== */
+button.logout {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button.logout:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(118, 75, 162, 0.5);
+}
+
+/* =====================
+   GALLERY (MASONRY)
+===================== */
+.gallery {
+  column-count: 3;
+  column-gap: 16px;
+  padding: 1rem;
+}
+
+/* =====================
+   IMAGE CARD
+===================== */
+.card {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+/* =====================
+   DELETE IMAGE BUTTON
+===================== */
+.card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: linear-gradient(135deg, #ff4b5c, #ff1e56);
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  box-shadow: 0 6px 15px rgba(255, 75, 92, 0.4);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 900px) {
+  .gallery {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    column-count: 1;
+  }
+}
+
+/* =====================
+   LANDING HEADER
+===================== */
+.landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+/* =====================
+   LANDING BUTTONS
+===================== */
+.landing-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.landing-buttons a {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  min-width: 110px;
+}
+
+@media (max-width: 600px) {
+  .landing-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* =====================
+   GRADIENT TEXT
+===================== */
+.gradient-text {
+  font-size: 2.2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff512f, #dd2476, #00c6ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% }
+  100% { background-position: 200% }
+}
+
+/* =====================
+   DASHBOARD GRADIENT TITLE
+===================== */
+.dashboard-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #bb51b0, #dd2476, #00c6ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: dashGradient 4s linear infinite;
+}
+
+@keyframes dashGradient {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+/* dashbor file choose color and img na thakle*/
+.gallery p {
+  color: #fff;
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+ 
+}
+
+.upload-hint {
+  text-align: center;
+  color: #fff;
+  opacity: 0.7;
+  font-size: 0.85rem;
+ 
+}
+
+
